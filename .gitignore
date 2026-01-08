@@ -1,0 +1,22 @@
+# cache / runtime
+.cache/
+*.log
+*.tmp
+
+# secrets
+*.env
+*.key
+*.pem
+
+# system-specific
+.config/pulse/
+.config/pipewire/
+.config/dconf/
+.config/chromium/
+.config/google-chrome/
+.config/discord/
+.config/spotify/
+
+# editor lixo
+*.swp
+*.bak
